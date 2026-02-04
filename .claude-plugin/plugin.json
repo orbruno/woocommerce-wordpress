@@ -1,0 +1,22 @@
+{
+  "name": "woocommerce-wordpress",
+  "version": "0.1.1",
+  "description": "Complete WooCommerce and WordPress API integration for managing sites without the dashboard. Includes backup management, security auditing, and multi-site support.",
+  "author": {
+    "name": "Orlando Bruno",
+    "email": "orlando@example.com"
+  },
+  "keywords": [
+    "woocommerce",
+    "wordpress",
+    "cms",
+    "ecommerce",
+    "api",
+    "backup",
+    "content-management",
+    "metabox",
+    "custom-fields"
+  ],
+  "mcpServers": "./.mcp.json",
+  "hooks": {}
+}
